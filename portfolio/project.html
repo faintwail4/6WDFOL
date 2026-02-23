@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio Projects | Jan Kryzon Yamzon</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css\js/style.css">
+
+    <!-- Font Awesome (for moon icon) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Jan.</div>
+
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="project.html" class="active">Portfolio</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button id="mode-toggle" class="mode-btn" aria-label="Toggle Dark Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="projects-header">
+            <h1>Featured Projects</h1>
+            <p>A showcase of my recent work and technical expertise.</p>
+        </section>
+
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+            <article class="project-card">
+                <img src="assets/images/project1-thumb.jpg"
+                     alt="Project One Screenshot"
+                     class="project-img">
+
+                <div class="project-content">
+                    <h3>Personal Portfolio Website</h3>
+                    <p><strong>Tools:</strong> HTML, CSS, JavaScript</p>
+                    <p>
+                        A responsive portfolio website showcasing my skills,
+                        projects, and contact information.
+                    </p>
+
+                    <div class="project-links">
+                        <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="btn-small">
+                            Live Demo
+                        </a>
+                        <a href="https://github.com/yourusername/project1" target="_blank" rel="noopener noreferrer" class="btn-small github">
+                            GitHub Repo
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card">
+                <img src="assets/images/project2-thumb.jpg"
+                     alt="Project Two Screenshot"
+                     class="project-img">
+
+                <div class="project-content">
+                    <h3>Modern Landing Page</h3>
+                    <p><strong>Tools:</strong> React, Tailwind CSS</p>
+                    <p>
+                        A clean and modern landing page built using React and Tailwind,
+                        optimized for performance and responsiveness.
+                    </p>
+
+                    <div class="project-links">
+                        <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="btn-small">
+                            Live Demo
+                        </a>
+                        <a href="https://github.com/yourusername/project2" target="_blank" rel="noopener noreferrer" class="btn-small github">
+                            GitHub Repo
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blog & Insights | Jan Kryzon Yamzon</title>
+    <meta name="description" content="Blog posts and insights by Jan Kryzon Yamzon about web development, coding, and learning experiences.">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css\js/style.css">
+
+    <!-- Font Awesome (for moon icon) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Jan.</div>
+
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="project.html">Portfolio</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button id="mode-toggle" class="mode-btn" aria-label="Toggle Dark Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="blog-header">
+            <h1>Blog & Insights</h1>
+            <p>Sharing my thoughts on web development and my learning journey.</p>
+        </section>
+
+        <div class="blog-list">
+
+            <!-- Blog Post 1 -->
+            <article class="blog-post">
+                <span class="blog-date">February 22, 2026</span>
+                <h2>My Journey as a Web Developer</h2>
+                <p>
+                    Starting out in web development can be overwhelming,
+                    but focusing on fundamentals like HTML and CSS changed everything for me...
+                </p>
+                <a href="post1.html" class="read-more">
+                    Read Full Article →
+                </a>
+            </article>
+
+            <!-- Blog Post 2 -->
+            <article class="blog-post">
+                <span class="blog-date">February 15, 2026</span>
+                <h2>3 Tips for Building Responsive Websites</h2>
+                <p>
+                    Responsiveness isn’t just about mobile views — it’s about accessibility,
+                    performance, and clean layout structure.
+                </p>
+                <a href="post2.html" class="read-more">
+                    Read Full Article →
+                </a>
+            </article>
+
+        </div>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer></script>
+
+</body>
+</html>
